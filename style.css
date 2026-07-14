@@ -1,0 +1,308 @@
+/* ===========================
+   Google Font
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F5F7FA;
+    color:#333;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    background:#0B1F3A;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    padding:12px 0;
+}
+
+.navbar-brand{
+    color:#fff !important;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:#fff !important;
+    font-weight:500;
+    margin-left:18px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#7CC5FF !important;
+}
+
+/* ===========================
+   Home Section
+=========================== */
+
+#home{
+    background:linear-gradient(135deg,#0B1F3A,#1E4E8C);
+    color:white;
+    padding:120px 0 90px;
+}
+
+#home h1{
+    font-size:50px;
+    font-weight:700;
+}
+
+#home h4{
+    font-weight:400;
+    margin:20px 0;
+}
+
+#home p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ===========================
+   Profile Image
+=========================== */
+
+.profile-img{
+    width:230px;
+    height:230px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid white;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+    transition:.4s;
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+section{
+    padding:80px 0;
+    animation:fadeIn 1s ease;
+}
+
+#about{
+    background:white;
+}
+
+#education{
+    background:#EEF3F9;
+}
+
+#skills{
+    background:white;
+}
+
+#projects{
+    background:#EEF3F9;
+}
+
+#contact{
+    background:white;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+h2{
+    color:#0B1F3A;
+    font-weight:700;
+    margin-bottom:45px;
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    width:70px;
+    height:4px;
+    background:#3E8ED0;
+    display:block;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+/* ===========================
+   About
+=========================== */
+
+.about-text{
+    text-align:justify;
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.18);
+}
+
+.card-body{
+    padding:30px;
+}
+
+/* ===========================
+   Skills
+=========================== */
+
+.progress{
+    height:12px;
+    border-radius:20px;
+    background:#DCE7F5;
+}
+
+.progress-bar{
+    border-radius:20px;
+    font-weight:600;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+    border-radius:30px;
+    padding:10px 25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(0,0,0,.2);
+}
+
+/* ===========================
+   LinkedIn
+=========================== */
+
+.linkedin-btn{
+    background:#0B1F3A;
+    color:white;
+    border:none;
+}
+
+.linkedin-btn:hover{
+    background:#153B6D;
+    color:white;
+}
+
+/* ===========================
+   GitHub
+=========================== */
+
+.github-btn{
+    background:#0B1F3A;
+    color:white;
+    border:none;
+}
+
+.github-btn:hover{
+    background:#153B6D;
+    color:white;
+}
+
+/* ===========================
+   Contact Icons
+=========================== */
+
+.contact-icon{
+    color:#0B1F3A;
+    transition:.3s;
+}
+
+.contact-icon:hover{
+    color:#3E8ED0;
+    transform:scale(1.15);
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+    background:#0B1F3A;
+    color:white;
+    padding:25px;
+    text-align:center;
+    font-size:15px;
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+@keyframes fadeIn{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+#home{
+    text-align:center;
+}
+
+#home h1{
+    font-size:38px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    margin-bottom:30px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+.btn{
+    margin-top:10px;
+}
+
+.about-text{
+    text-align:left;
+}
+
+}
